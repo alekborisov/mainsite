@@ -1,0 +1,109 @@
+<!DOCTYPE HTML>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="index, follow">
+<title>Alek Borisov - Coding - Cyberborea-KZgallery</title>
+<link rel="shortcut icon" href="../content/favicon-ab.png" type="image/png">
+<link rel="stylesheet" type="text/css" href="../style.css">
+<link rel="stylesheet" type="text/css" href="../content/code/visitor/visitor.css">
+<link rel="stylesheet" type="text/css" href="../content/code/idealvisitor/idealvisitor.css">
+</head>
+
+<body>
+
+<header>
+
+<div class="container-menu">
+  <ul>
+  <li><a href="../pages/contact.html">Contact</a></li>
+  <li><a href="../pages/texts.html">Texts</a></li>
+  <li><a href="../pages/various.html">Various</a></li>
+  <li><a class="active" href="../pages/coding.html">Coding</a></li>
+  <li><a href="../pages/cryptoart.html">CryptoArt</a></li>
+  <li><a href="../pages/cyberborea.html">Cyberborea</a></li>
+  <li><a href="../index.html">Intro</a></li>
+  <div class="container-name">Alek Borisov</div>
+  </ul>
+</div>
+
+</header>
+
+<main>
+
+<div class="container-title"><br>
+
+<div class="ttl"><h3>Cyberborea x KZ Gallery</h3>
+<p>My virtual exhibition, viewed through the eyes of an AI agent, at KZ Gallery –<br>
+an online contemporary art gallery.</p>
+</div>
+
+</div>
+
+<div class="container-border">Home > Coding > Cyberborea x KZ Gallery</div>
+
+<div class="container-coding" style="background-image: url(../content/images/Site_Bg8x8-Black.png)">
+
+<!-- ===== Player ===== -->
+<div class="visitor-player">
+  <div id="vp-stage" tabindex="0">
+    <canvas id="vp-canvas"></canvas>
+    <div id="vp-hud"></div>
+
+    <div id="vp-splash" class="vp-overlay">
+      <img class="kz" src="https://kzgallery.com/wp-content/uploads/2022/03/logozozz2.png" alt="Kz gallery"
+           onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+      <div class="kz-text">Kz gallery</div>
+      <h2 id="vp-title">CYBERBOREA</h2>
+      <div class="sub" id="vp-sub">Alek Borisov &middot; Kz gallery VR</div>
+      <button class="vp-btn" id="vp-enter" disabled>&#9654; ENTER</button>
+      <div id="vp-status">loading&hellip;</div>
+    </div>
+
+    <div id="vp-end" class="vp-overlay hidden">
+      <div class="box">
+        <p id="vp-end-text"></p>
+        <div class="row">
+          <a class="vp-btn" id="vp-more" href="https://kzgallery.com/exhibitions/" target="_blank"></a>
+          <button class="vp-btn ghost" id="vp-again"></button>
+          <button class="vp-btn ghost" id="vp-close"></button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="vp-bar">
+    <button id="b-play" disabled>&#9654; Enter</button>
+    <button id="b-next" disabled>&#9197; Next</button>
+    <button id="b-sound" class="on">&#9835; Sound</button>
+    <label>Speed <input type="range" id="r-speed" min="0.25" max="4" step="0.25" value="1"> <span id="t-speed">1&times;</span></label>
+    <span class="grow"></span>
+    <button id="b-full">&#9974; Fullscreen</button>
+    <button id="b-clean">&#9633; Clean 1920&times;1080</button>
+  </div>
+  <div class="vp-keys">Keys: Enter start &middot; Space pause &middot; &rarr; next &middot; +/&minus; speed &middot; M sound &middot; F fullscreen &middot; drag to look around while paused</div>
+</div>
+
+<!-- ===== Text under the player: write here ===== -->
+<div class="visitor-text">
+<p>
+<br>
+Cyberborea project is dedicated to various aspects of the expansion and transformation of human reality through new technologies. The project's name goes back to the legendary country Hyperborea. The imagination of the Greeks endowed these lands with utopian and miraculous features, where people do not feel the need, are not burdened by work, and do not suffer from diseases. Their life is filled with art and they do not die until they want it.
+</p>
+</div>
+
+</div>
+
+</main>
+
+<footer>
+
+<div class="container-foot">HTML+CSS+IPFS ~ Deployed by Alek</div>
+
+</footer>
+
+<script src="../content/code/visitor/visitor.js"></script>
+
+</body>
+
+</html
