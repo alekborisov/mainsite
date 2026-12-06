@@ -1,0 +1,77 @@
+/* =====================================================================
+   VISITOR PLAYER — styles for the "Cyberborea x KZ Gallery" page only.
+   Connected only on pages/cyberborea-kzgallery.html, does not affect other pages.
+   Grid as on the main page: 50px left offset, 750px width (like .intro-column).
+   ===================================================================== */
+
+/* ---------- player ---------- */
+.visitor-player {
+  margin: 50px 0 0 50px;
+  width: 750px;
+  text-align: left;
+  }
+
+#vp-stage { position: relative; width: 750px; height: 422px; background: #000; overflow: hidden; cursor: grab; outline: none; }
+#vp-stage canvas { display: block; width: 100%; height: 100%; }
+#vp-stage.dragging { cursor: grabbing; }
+
+/* splash and end overlays */
+.vp-overlay { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center;
+  text-align: center; color: #D3D3D3; font-family: Courier, monospace; transition: opacity .6s; }
+.vp-overlay.hidden { opacity: 0; pointer-events: none; }
+#vp-splash { background: radial-gradient(ellipse at center, rgba(0,0,0,.25) 0%, rgba(0,0,0,.75) 100%); }
+#vp-splash img.kz { height: 46px; margin-bottom: 22px; filter: drop-shadow(0 0 6px rgba(0,0,0,.6)); }
+#vp-splash .kz-text { font-size: 20pt; letter-spacing: 4px; margin-bottom: 22px; color: #fff; display: none; }
+#vp-splash h2 { margin: 0; font-family: Verdana, Arial, Helvetica, sans-serif; font-weight: normal; font-size: 30pt; letter-spacing: 6px; color: #fff; text-shadow: 0 0 12px rgba(0,153,204,.8); }
+#vp-splash .sub { margin: 8px 0 28px; font-size: 10pt; color: #D3D3D3; }
+.vp-btn { font-family: Courier, monospace; font-size: 11pt; color: #fff; background: #0099CC; border: 0; padding: 10px 26px; cursor: pointer; letter-spacing: 2px; }
+.vp-btn:hover { background: #006699; }
+.vp-btn[disabled] { background: #555; color: #999; cursor: default; }
+.vp-btn.ghost { background: transparent; border: 1px solid #808080; color: #D3D3D3; }
+.vp-btn.ghost:hover { background: #333; }
+#vp-status { margin-top: 14px; font-size: 9pt; color: #AAAAAA; min-height: 1.2em; }
+
+#vp-end { background: rgba(0,0,0,.78); }
+#vp-end .box { background: #333333; padding: 28px 30px; max-width: 640px; border-top: 4px solid #0099CC; }
+#vp-end p { margin: 0 0 18px; line-height: 1.5em; }
+#vp-end .row { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
+#vp-end a.vp-btn { text-decoration: none; display: inline-block; }
+
+#vp-hud { position: absolute; left: 12px; bottom: 10px; color: #fff; font-family: Courier, monospace; font-size: 9pt;
+  text-shadow: 0 0 4px #000; opacity: .75; pointer-events: none; transition: opacity .6s; }
+
+/* control bar under the player, same palette as the site menu */
+.vp-bar { display: flex; align-items: center; gap: 6px; background: #333333; color: #D3D3D3; font-family: Courier, monospace; font-size: 9pt; padding: 6px 8px; flex-wrap: wrap; }
+.vp-bar button { font-family: Courier, monospace; font-size: 9pt; color: #fff; background: transparent; border: 0; padding: 6px 10px; cursor: pointer; }
+.vp-bar button:hover { background: #808080; }
+.vp-bar button.on { background: #0099CC; }
+.vp-bar button[disabled] { color: #666; cursor: default; background: transparent; }
+.vp-bar label { display: flex; align-items: center; gap: 6px; margin-left: 6px; }
+.vp-bar input[type=range] { width: 110px; accent-color: #0099CC; }
+.vp-bar .grow { flex: 1; }
+.vp-keys { margin-top: 6px; color: #808080; font-family: Courier, monospace; font-size: 8pt; text-align: left; }
+
+/* ---------- text box under the player (like .intro-column, 200px high) ---------- */
+.visitor-text {
+  margin: 30px 0 0 50px;
+  width: 670px;          /* 670 + 2 x 40 padding = 750, player width */
+  height: 200px;
+  padding: 0px 40px;
+  word-break: break-word;
+  text-align: justify;
+  overflow: hidden;
+  background: #AAAAAA;
+  color: #000000;
+  }
+
+/* ---------- clean mode (?clean): only the player, full window, e.g. 1920x1080 ---------- */
+body.clean { background: #000; overflow: hidden; }
+body.clean header, body.clean .container-title, body.clean .container-border, body.clean .visitor-text,
+body.clean footer, body.clean .vp-bar, body.clean .vp-keys { display: none !important; }
+body.clean .container-coding { max-width: none; padding: 0; background: none !important; }
+body.clean .visitor-player { margin: 0; width: 100vw; }
+body.clean #vp-stage { width: 100vw; height: 100vh; cursor: none; }
+body.clean #vp-stage.show-cursor { cursor: grab; }
+body.clean #vp-hud { opacity: 0; }
+#vp-stage:fullscreen { width: 100vw; height: 100vh; }
+#vp-stage:-webkit-full-screen { width: 100vw; height: 100vh; }
