@@ -1,0 +1,125 @@
+<!DOCTYPE HTML>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="index, follow">
+<title>Alek Borisov - Coding - Ideal Visitor</title>
+<link rel="shortcut icon" href="../content/favicon-ab.png" type="image/png">
+<link rel="stylesheet" type="text/css" href="../style.css">
+<link rel="stylesheet" type="text/css" href="../content/code/visitor/visitor.css">
+<link rel="stylesheet" type="text/css" href="../content/code/idealvisitor/idealvisitor.css">
+</head>
+
+<body>
+
+<header>
+
+<div class="container-menu">
+  <ul>
+  <li><a href="../pages/contact.html">Contact</a></li>
+  <li><a href="../pages/texts.html">Texts</a></li>
+  <li><a href="../pages/various.html">Various</a></li>
+  <li><a class="active" href="../pages/coding.html">Coding</a></li>
+  <li><a href="../pages/cryptoart.html">CryptoArt</a></li>
+  <li><a href="../pages/cyberborea.html">Cyberborea</a></li>
+  <li><a href="../index.html">Intro</a></li>
+  <div class="container-name">Alek Borisov</div>
+  </ul>
+</div>
+
+</header>
+
+<main>
+
+<div class="container-title"><br>
+
+<div class="ttl"><h3>Ideal Visitor</h3>
+<p>A project dedicated to a new, tireless, and attentive Subject of the artistic process<br>
+in the art world: artificial intelligence, exploring virtual exhibitions.</p>
+</div>
+
+</div>
+
+<div class="container-border">Home > Coding > Ideal Visitor</div>
+
+<div class="container-coding" style="background-image: url(../content/images/Site_Bg8x8-Black.png)">
+
+<!-- ===== Player ===== -->
+<div class="visitor-player">
+  <div id="vp-stage" tabindex="0">
+    <canvas id="vp-canvas"></canvas>
+    <iframe id="sf-frame" title="3D viewer" allow="autoplay; fullscreen; xr-spatial-tracking" allowfullscreen style="display:none"></iframe>
+    <div id="vp-hud"></div>
+
+    <div id="vp-splash" class="vp-overlay">
+      <img class="kz" id="vp-logo" src="https://kzgallery.com/wp-content/uploads/2022/03/logozozz2.png" alt="Kz gallery" style="display:none">
+      <div class="kz-text" id="vp-logo-text">Kz gallery</div>
+      <h2 id="vp-title">IDEAL VISITOR</h2>
+      <div class="sub" id="vp-sub">&nbsp;</div>
+      <button class="vp-btn" id="vp-enter" disabled>&#9654; MARATHON</button>
+      <div id="vp-status">loading&hellip;</div>
+    </div>
+
+    <div id="vp-end" class="vp-overlay hidden">
+      <div class="box">
+        <p id="vp-end-text"></p>
+        <div class="row">
+          <a class="vp-btn" id="vp-more" href="https://kzgallery.com/exhibitions/" target="_blank">Kz gallery exhibitions &rarr;</a>
+          <button class="vp-btn ghost" id="vp-next-gal">Random next</button>
+          <button class="vp-btn ghost" id="vp-again">Again</button>
+          <button class="vp-btn ghost" id="vp-close">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="vp-bar">
+    <button id="b-play" disabled>&#9654; Enter</button>
+    <button id="b-next" disabled>&#9197; Next</button>
+    <button id="b-marathon">&#10227; Marathon</button>
+    <button id="b-skip" disabled>&#9193; Gallery</button>
+    <button id="b-sound" class="on">&#9835;</button>
+    <label>Speed <input type="range" id="r-speed" min="0.25" max="4" step="0.25" value="1"> <span id="t-speed">1&times;</span></label>
+    <span class="grow"></span>
+    <button id="b-full">&#9974; Full</button>
+    <button id="b-clean">&#9633; Clean</button>
+  </div>
+  <div class="vp-keys">Keys: Enter start &middot; Space pause &middot; &rarr; next room/stop &middot; Shift+&rarr; next gallery &middot; R marathon &middot; +/&minus; speed &middot; M sound &middot; F full</div>
+
+  <!-- ===== Address field + gallery list ===== -->
+  <div class="iv-ask">
+    <form id="iv-form" autocomplete="off">
+      <input id="iv-url" type="text" spellcheck="false" placeholder="paste a gallery address:">
+      <button class="iv-go" type="submit">GO</button>
+    </form>
+    <div class="iv-list" id="iv-chips">
+    </div>
+  </div>
+
+  <!-- ===== Agent journal ===== -->
+  <div id="iv-log"></div>
+</div>
+
+<div class="visitor-text">
+<p>
+<br>
+The Ideal Visitor of a contemporary art gallery carefully explores the exhibitions presented to them. The starting point is KZ Gallery, a platform for virtual exhibitions. The list of available galleries is located below the address bar and will expand over time. Choose the random mode to visit all exhibitions (Marathon), or suggest your own destination by entering a link in the address bar — if the format is suitable, the Ideal Visitor will certainly pay it a visit.
+</p>
+</div>
+
+</div>
+
+</main>
+
+<footer>
+
+<div class="container-foot">HTML+CSS+IPFS ~ Deployed by Alek</div>
+
+</footer>
+
+<script src="https://static.sketchfab.com/api/sketchfab-viewer-1.12.1.js"></script>
+<script src="../content/code/idealvisitor/idealvisitor.js"></script>
+
+</body>
+
+</html>
