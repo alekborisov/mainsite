@@ -1,0 +1,76 @@
+/* =====================================================================
+   IDEAL VISITOR — additions to visitor.css (address field, gallery list, journal).
+   Connected only on pages/idealvisitor.html, after visitor.css.
+   ===================================================================== */
+
+/* address field + gallery list (under the control bar) */
+.iv-ask { margin-top: 30px; text-align: left; font-family: Courier, monospace; }
+#iv-form { display: flex; gap: 0; }
+#iv-url {
+  flex: 1; min-width: 0; font-family: Courier, monospace; font-size: 11pt; color: #000000;
+  background: #D3D3D3; border: 0; padding: 9px 12px; outline: none;
+  }
+#iv-url:focus { background: #FFFFFF; }
+#iv-url::placeholder { color: #808080; }
+.iv-go { font-family: Courier, monospace; font-size: 11pt; color: #FFFFFF; background: #0099CC; border: 0; padding: 9px 22px; cursor: pointer; letter-spacing: 2px; }
+.iv-go:hover { background: #006699; }
+
+.iv-list { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-top: 8px; font-size: 9pt; color: #808080; }
+.iv-chip { color: #D3D3D3; background: #333333; padding: 4px 10px; text-decoration: none; }
+.iv-chip:hover { background: #808080; color: #FFFFFF; }
+#iv-all, .iv-src { font-family: Courier, monospace; font-size: 9pt; color: #D3D3D3; background: #333333; border: 0; padding: 4px 6px; max-width: 320px; cursor: pointer; }
+
+/* agent journal */
+#iv-log {
+  margin-top: 12px; height: 200px; overflow-y: auto; padding: 10px 14px;
+  background: #1A1A1A; border-left: 4px solid #0099CC;
+  font-family: Courier, monospace; font-size: 9pt; line-height: 1.5em; color: #D3D3D3; text-align: left;
+  white-space: pre-wrap; word-break: break-word;
+  }
+#iv-log .lg.cmd  { color: #FFFFFF; margin-top: 6px; }
+#iv-log .lg.ok   { color: #7FD1EE; }
+#iv-log .lg.warn { color: #E0B060; }
+#iv-log .lg.err  { color: #E07070; }
+#iv-log .lg.dim  { color: #808080; }
+#iv-log a.iv-sugg { color: #0099CC; text-decoration: none; }
+#iv-log a.iv-sugg:hover { color: #7FD1EE; }
+#iv-log::-webkit-scrollbar { width: 8px; }
+#iv-log::-webkit-scrollbar-thumb { background: #333333; }
+
+/* marathon / skip buttons in the control bar */
+.vp-bar button#b-marathon.on { background: #0099CC; }
+
+/* end dialog: 4 buttons */
+#vp-end .row .vp-btn { padding: 9px 12px; font-size: 10pt; letter-spacing: 1px; }
+
+/* this page grows with its content (cancels a fixed height of .container-coding in style.css) */
+.container-coding { height: auto; padding-bottom: 50px; overflow: hidden; }
+
+/* the text box sits under the journal */
+.container-coding .visitor-text { margin-top: 30px; }
+
+/* clean mode: hide the new parts too */
+body.clean .iv-ask, body.clean #iv-log { display: none !important; }
+body.clean .container-coding { max-width: none; padding: 0; background: none !important; }
+
+/* exhibition buttons + full list in one row */
+.iv-list { flex-wrap: nowrap; white-space: nowrap; }
+
+/* section lists under the address field (KZ gallery, Sketchfab, ...) */
+.iv-src { width: auto; min-width: 150px; max-width: 190px; padding: 4px 10px; -webkit-appearance: none; -moz-appearance: none; appearance: none; }
+.iv-src:hover { background: #808080; color: #FFFFFF; }
+
+/* Sketchfab 3D viewer inside the player */
+#sf-frame { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; display: block; background: #000; }
+#vp-hud { z-index: 2; }
+
+/* start screen picture (put the file next to this css: content/code/idealvisitor/splash.jpg, 1500x844 or 1920x1080) */
+#vp-splash.idle {
+  background:
+    radial-gradient(ellipse at center, rgba(0,0,0,.15) 0%, rgba(0,0,0,.65) 100%),
+    url(splash.jpg) center / cover no-repeat,
+    #000;
+  }
+/* start screen only: no blue glow on the title, text block 10px lower (closer to the picture's "equator") */
+#vp-splash.idle h2 { text-shadow: none; }
+#vp-splash.idle { padding-top: 38px; box-sizing: border-box; }
